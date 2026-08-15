@@ -1,0 +1,20 @@
+{
+  "validUser": {
+    "name": "მაია მასიურაძე",
+    "personalId": "14001001515",
+    "email": "maiamaisuradze@gmail.com",
+    "phone": "555151515",
+    "password": "Maia123"
+  },
+
+  "newUser": {
+    "name": "მაია სურმავა",
+    "personalId": "12001001299",
+    "email": "maiasurmava15@gmail.com",
+    "phone": "555158813",
+    "password": "surmava123123"
+  }
+
+}
+
+  
