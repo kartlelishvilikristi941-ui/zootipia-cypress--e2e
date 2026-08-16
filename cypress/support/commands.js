@@ -25,14 +25,17 @@
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
 
 
+
 Cypress.Commands.add('openLogin', () => {
-  cy.contains('შესვლა').first().click()
+  cy.get('.rprof > p').should('be.visible').click()
 })
 
 Cypress.Commands.add('openRegistration', () => {
-  cy.contains('შესვლა').first().click()
-  cy.contains('გაიარეთ რეგისტრაცია').click()
+  cy.get('.rprof > p').should('be.visible').click()
+
+  cy.contains('a', 'გაიარეთ რეგისტრაცია').should('be.visible').click()
 })
+
 Cypress.Commands.add('openZootopia', () => {
   cy.visit('/ka')
 })
